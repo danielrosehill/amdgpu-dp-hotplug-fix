@@ -1,0 +1,12 @@
+[Unit]
+Description=Re-scan DisplayPort connections (AMDGPU HPD workaround)
+After=graphical.target
+Wants=graphical.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/dp-rescan.sh
+RemainAfterExit=no
+
+[Install]
+WantedBy=graphical.target
