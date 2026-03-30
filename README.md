@@ -1,5 +1,7 @@
 # AMDGPU DisplayPort Hotplug Detection Fix
 
+**Part of the [Patches Index](https://github.com/danielrosehill/Patches-Repos-Index).**
+
 ## Problem
 
 On systems with AMD Radeon RX 7700 XT / 7800 XT (Navi 32, `gfx1101`) GPUs running Linux kernel 6.14+, DisplayPort monitors can fail to be detected at boot. The GPU misses the HPD (Hot-Plug Detect) signal during early initialization, leaving the monitor in a `disconnected` state despite being physically connected and powered on.
